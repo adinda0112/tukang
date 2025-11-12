@@ -16,17 +16,11 @@ class SplashPage extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Image.asset(
-                  'assets/images/logo_tukang.png',
-                  width: 120,
-                ),
-                const SizedBox(height: 20),
-                const Text(
-                  'Teman Tukang',
-                  style: TextStyle(
-                    color: Color(0xFFFF9800),
-                    fontSize: 32,
-                    fontWeight: FontWeight.bold,
-                  ),
+                  'assets/images/logo_temantukang.png',
+                  width:
+                      MediaQuery.of(context).size.width *
+                      0.5, // 50% dari lebar layar
+                  fit: BoxFit.contain,
                 ),
                 const SizedBox(height: 40),
                 const Text(
@@ -83,7 +77,10 @@ class SplashPage extends StatelessWidget {
                 ),
 
                 const SizedBox(height: 30),
-                const Text('Baru ingin mendaftar?', style: TextStyle(fontSize: 15)),
+                const Text(
+                  'Baru ingin mendaftar?',
+                  style: TextStyle(fontSize: 15),
+                ),
                 const Text(
                   'Hubungi Kami',
                   style: TextStyle(

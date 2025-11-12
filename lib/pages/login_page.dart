@@ -40,9 +40,13 @@ class LoginPage extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 40),
         child: Column(
           children: [
-            // Logo di atas
-            const Icon(Icons.construction, size: 100, color: Colors.orange),
+            // 🔸 Ganti ikon dengan logo gambar
+            Image.asset(
+              'assets/images/logo_temantukang.png',
+              width: MediaQuery.of(context).size.width * 0.5,
+            ),
             const SizedBox(height: 20),
+
             const Text(
               'Selamat Datang!',
               style: TextStyle(
@@ -61,7 +65,9 @@ class LoginPage extends StatelessWidget {
             // Input Email / No. Ponsel
             TextField(
               controller: inputController,
-              keyboardType: isEmail ? TextInputType.emailAddress : TextInputType.phone,
+              keyboardType: isEmail
+                  ? TextInputType.emailAddress
+                  : TextInputType.phone,
               decoration: InputDecoration(
                 labelText: isEmail ? 'Alamat Email' : 'Nomor Telepon',
                 prefixIcon: Icon(
@@ -84,7 +90,10 @@ class LoginPage extends StatelessWidget {
               obscureText: true,
               decoration: InputDecoration(
                 labelText: 'Kata Sandi',
-                prefixIcon: const Icon(Icons.lock_outline, color: Colors.orange),
+                prefixIcon: const Icon(
+                  Icons.lock_outline,
+                  color: Colors.orange,
+                ),
                 filled: true,
                 fillColor: Colors.orange.withOpacity(0.05),
                 border: OutlineInputBorder(
